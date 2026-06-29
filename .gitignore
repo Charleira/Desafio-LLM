@@ -39,3 +39,13 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Replit specific
+.replit
+.config/
+.cache/
+.local/
+.agents/
+replit.nix
+.upm/
+.breakpoints
