@@ -1,0 +1,17 @@
+.next
+node_modules
+pnpm-lock.yaml
+public
+.vercel
+coverage
+dist
+build
+*.min.js
+*.min.css
+.replit
+replit.nix
+.config
+.cache
+.local
+.agents
+.upm
