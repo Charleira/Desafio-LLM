@@ -97,7 +97,7 @@ describe("POST /api/chat", () => {
   });
 
   it("returns 502 when OpenRouter responds with error", async () => {
-    fetchMock.mockResolvedValueOnce(new Response("upstream down", { status: 500 }));
+    fetchMock.mockResolvedValue(new Response("upstream down", { status: 500 }));
 
     const request = buildRequest({
       question: "Quais as fraquezas do Pikachu?",
@@ -109,7 +109,7 @@ describe("POST /api/chat", () => {
   });
 
   it("returns 502 when network fails", async () => {
-    fetchMock.mockRejectedValueOnce(new Error("ECONNRESET"));
+    fetchMock.mockRejectedValue(new Error("ECONNRESET"));
 
     const request = buildRequest({
       question: "Quais as fraquezas do Pikachu?",
