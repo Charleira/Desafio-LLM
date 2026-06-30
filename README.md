@@ -4,7 +4,7 @@
 > via OpenRouter, permitindo conversar com uma IA especialista em Pokemon sobre
 > qualquer criatura da pokedex.
 
-🔗 **Deploy:** _[adicionar URL apos publicar na Vercel]_
+🔗 **Deploy:** Deploy(https://desafio-estagio-levva-carlos-eduard.vercel.app/)
 📦 **Repositorio:** este repositorio (privado)
 👤 **Autor:** Carlos Eduardo Piacente de Andrade
 
