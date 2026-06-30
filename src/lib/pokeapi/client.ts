@@ -18,7 +18,7 @@ interface FetchOptions {
   revalidate?: number;
 }
 
-async function pokeFetch<T>(
+async function pokeFetch(
   path: string,
   options: FetchOptions = {},
 ): Promise<{ status: number; data: unknown }> {
