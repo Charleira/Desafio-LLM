@@ -1,4 +1,4 @@
-# 🔴 Pokedex Inteligente — Desafio Estagio Levva
+# 🔴 Pokedex Inteligente — Desafio
 
 > Pokedex moderna que consome a PokeAPI e integra com modelos de linguagem (LLM)
 > via OpenRouter, permitindo conversar com uma IA especialista em Pokemon sobre
